@@ -1,0 +1,18 @@
+[project]
+name = "nidar-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cgal>=6.0.1.post202410241521",
+    "fastapi>=0.123.0",
+    "geopandas>=1.1.1",
+    "matplotlib>=3.10.7",
+    "networkx>=3.6",
+    "ortools>=9.14.6206",
+    "pydantic>=2.12.5",
+    "shapely>=2.1.2",
+    "triangle>=20250106",
+    "websockets>=15.0.1",
+]
